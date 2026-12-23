@@ -1,0 +1,15 @@
+# Data is downloaded with scripts/download_data.py and never committed
+data/
+
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+*.log
+.coverage
+htmlcov/
+.vscode/
+.idea/
+.ipynb_checkpoints/
