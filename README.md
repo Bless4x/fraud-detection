@@ -1,5 +1,7 @@
 # Card fraud detection with cost-based decisions
 
+**Try it live:** https://blessedmasai-fraud-detection-demo.vercel.app (runs in your browser, no install).
+
 A fraud model for card payments that is judged the way a bank would judge it: by the money it saves, not by its accuracy.
 
 It uses the public [Kaggle credit card fraud dataset](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud): 284,807 card transactions made by European cardholders over two days in September 2013, of which 492 (0.173%) are fraud. A logistic regression is trained with **class weights** to cope with how rare fraud is, evaluated on **precision, recall and the precision-recall curve**, and its blocking **threshold is set by weighing what a missed fraud costs against what a wrongly blocked customer costs**.
